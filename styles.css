@@ -1944,3 +1944,58 @@ html:not([data-room="code"]) .invite-with-code {
     display: none;
   }
 }
+
+/* ---------- App Store button ---------- */
+.appstore {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 58px;
+  padding: 9px 22px 9px 18px;
+  border-radius: 14px;
+  background: #fff;
+  color: #000;
+  text-decoration: none;
+  box-shadow: 0 14px 36px -14px rgba(200, 240, 49, 0.6);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.appstore:hover {
+  color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 20px 44px -14px rgba(200, 240, 49, 0.8);
+}
+
+.appstore .apple {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  margin-top: -3px;
+}
+
+.appstore-text > span {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  text-align: left;
+}
+
+.appstore-text small {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.appstore-text strong {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .appstore,
+  .appstore:hover {
+    transform: none;
+    transition: none;
+  }
+}

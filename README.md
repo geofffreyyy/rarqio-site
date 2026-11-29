@@ -6,10 +6,10 @@ no cookies, no analytics, no third-party requests (system fonts, everything
 self-hosted).
 
 **Status:** live on GitHub Pages at <https://geofffreyyy.github.io/rarqio-site/>,
-published from `main` (root). Version 1.0 of the app was sent to Apple on
-18 November 2026 and is waiting for review, so the page says "Coming soon to the
-App Store" and has no App Store link yet. The day the app is out, run
-`python3 tools/launch.py <App Store address>` (see "Before publishing").
+published from `main` (root). Version 1.0 of the app has been on the App Store
+since 26 November 2026 (free, app id 6834092888); `tools/launch.py` switched the
+page to the store link on 29 November 2026 (Smart App Banner, App Store buttons,
+status note and band, FAQ, link previews).
 
 ## Address
 
